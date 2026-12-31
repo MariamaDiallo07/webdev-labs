@@ -1,0 +1,8 @@
+node_modules/
+events.db
+
+node_modules/
+.env
+events.db
+**/server/jar
+**/server/admin
